@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-07T01:06:42.913Z",
+  "checkedAt": "2026-12-07T09:44:28.282Z",
   "scope": "recent",
   "months": [
     {
@@ -245,14 +245,14 @@
       "year": 2026,
       "month": 11,
       "count": 143,
-      "updatedAt": "2026-12-07T01:06:40.691Z",
+      "updatedAt": "2026-12-07T09:44:25.619Z",
       "source": "https://docs.google.com/spreadsheets/d/1I-BSU71wGj7zkz0pc8uGbPW3s-mQULwWtfbHLOF_15E/edit"
     },
     {
       "year": 2026,
       "month": 12,
       "count": 19,
-      "updatedAt": "2026-12-07T01:06:41.902Z",
+      "updatedAt": "2026-12-07T09:44:27.273Z",
       "source": "https://docs.google.com/spreadsheets/d/1I-BSU71wGj7zkz0pc8uGbPW3s-mQULwWtfbHLOF_15E/edit"
     }
   ],
